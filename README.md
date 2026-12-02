@@ -9,7 +9,7 @@ GitHub profile: [mballen-1](https://github.com/mballen-1)
 ![Ozzy](220px-BlackSabbath19720012200.sized.jpg)
 
 ## Stack
-Buildless HTML, CSS, JavaScript and animated SVG. GitHub Pages serves the files directly; Jekyll is disabled with `.nojekyll`. The original Jekyll scaffold remains in Git history and in the repository for reference.
+Buildless HTML, CSS, JavaScript and animated SVG. GitHub Pages serves the files directly; `.nojekyll` disables Jekyll processing. The old Jekyll scaffold remains in Git history for reference. The published site has no Ruby dependencies or build step.
 
 ## Preview
 Run `python3 -m http.server 8000` in the repository, then open http://localhost:8000/.
